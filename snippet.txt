@@ -1,0 +1,22 @@
+<model-viewer src="febdve.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" animation-name="ButtonAction.001" exposure="0.46">
+    <button class="Hotspot" slot="hotspot-1" data-surface="4 0 1440 1442 1469 0.081 0.468 0.451" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Button</div>
+    </button><button class="Hotspot" slot="hotspot-2" data-surface="5 0 4065 4066 4380 0.481 0.249 0.270" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Cover</div>
+    </button><button class="Hotspot" slot="hotspot-3" data-surface="14 0 268 272 294 0.360 0.256 0.384" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Cameras</div>
+    </button><button class="Hotspot" slot="hotspot-4" data-surface="15 0 244 245 290 0.084 0.126 0.790" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Screen</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-surface="3 0 3536 3538 4023 0.075 0.168 0.757" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Base</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
